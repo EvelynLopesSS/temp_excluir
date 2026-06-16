@@ -1,0 +1,17 @@
+# Binários compilados
+main
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Pastas de dados e processamento (criadas automaticamente pelo código)
+uploads/
+outputs/
+temp/
+
+# Logs e arquivos de sistema
+*.log
+.DS_Store
+__MACOSX/
